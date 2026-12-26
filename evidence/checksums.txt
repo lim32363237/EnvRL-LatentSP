@@ -1,0 +1,5 @@
+fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe  Qwen2.5-0.5B-Instruct/model.safetensors
+c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539  ../qwen-tokenizer/tokenizer.json
+eea90499df27b9cb3147d1d1927264146d38194b575e25f70a82875545742dcb  ../official-games.zip
+25171f16e20ad7b048c47275c45b0babf3aa1cbab29cec97387922350a9844bc  ../trajectories.zip
+999968a0b2b2b52a202de2c18897023d23d1bbe1cb073c6c0ca7a260996824a4  evidence/tasks.tsv

@@ -1,0 +1,3 @@
+arm=R seed=11 gpus=1 model=Qwen/Qwen2.5-1.5B-Instruct steps=1
+Requires CUDA and requested GPU count
+2.13.0 0
